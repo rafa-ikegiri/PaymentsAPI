@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/k8s/">
+    <File Path="configmap.yaml" />
+    <File Path="Deployment.yaml" />
+    <File Path="secret.yaml" />
+    <File Path="service.yaml" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path="Dockerfile.txt" />
+  </Folder>
+  <Project Path="PaymentsAPI.API/PaymentsAPI.API.csproj" />
+  <Project Path="PaymentsAPI.Application/PaymentsAPI.Application.csproj" />
+  <Project Path="PaymentsAPI.Contracts/PaymentsAPI.Contracts.csproj" />
+  <Project Path="PaymentsAPI.Domain/PaymentsAPI.Domain.csproj" />
+  <Project Path="PaymentsAPI.Infrastructure/PaymentsAPI.Infrastructure.csproj" />
+</Solution>
